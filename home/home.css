@@ -1,0 +1,37 @@
+* {
+    margin-left: 0;
+    box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+    font: 27px "IM Fell DW Pica", Roboto Mono, sans-serif;
+    width: 60%;
+    font-size: calc(2px + 1.5vw);
+    display: block;
+    margin: auto;
+    background-color: #B8B7E5;
+    color: white;
+}
+
+#name {
+    font-size: calc(2px + 2vw);
+}
+
+#PFP {
+    max-width: 22%;
+    display: inline;
+    margin: auto;
+}
+
+.pride {
+    max-width: 15%;
+    padding: 1%;
+    display: block;
+    margin: auto;
+}
+
+a{
+    font-style: italic;
+    color: white;
+}
